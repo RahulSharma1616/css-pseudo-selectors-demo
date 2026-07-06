@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Selectors Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- User Interaction Section -->
+        <div class="section">
+            <h2 class="section-title">Interaction States</h2>
+            <button class="btn">Hover & Click Me</button>
+        </div>
+
+        <!-- Form Validation Section -->
+        <div class="section">
+            <h2 class="section-title">Form Input States</h2>
+            <label for="email">Enter a Valid Email (Type something invalid to see red):</label>
+            <input type="email" id="email" required placeholder="name@example.com">
+
+        </div>
+
+        <!-- Structural Position Section -->
+        <div class="section">
+            <h2 class="section-title">List Structural Positions</h2>
+            <ul>
+                <li>Item 1 (First Child gets a blue left border)</li>
+                <li>Item 2 (Even child gets a grey background)</li>
+                <li>Item 3 (Odd child)</li>
+                <li>Item 4 (Even child & Last child style combined)</li>
+            </ul>
+        </div>
+
+        <!-- Typography / Generated Content Section -->
+        <div class="section">
+            <h2 class="section-title">Typography & Elements</h2>
+            <p class="intro-text">
+                Highlight this paragraph with your mouse cursor to see the selection pseudo-element alter the native
+                blue background highlight to yellow.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

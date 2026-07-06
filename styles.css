@@ -1,0 +1,131 @@
+/* General Setup Styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+.container {
+  max-width: 600px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.section {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+/* ========================================================
+           1. USER INTERACTION PSEUDO-CLASSES (:)
+           ======================================================== */
+
+/* :hover - Triggers when mouse pointer rolls over the button */
+.btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* :active - Triggers at the exact moment the button is clicked */
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* ========================================================
+           2. FORM & VALIDATION PSEUDO-CLASSES (:)
+           ======================================================== */
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* :focus - Triggers when the input field is clicked into or selected */
+input:focus {
+  border-color: #28a745;
+  outline: none;
+  background-color: #f1fbf3;
+}
+
+/* :invalid - Applies styles if input value fails HTML5 validation rules */
+input:invalid {
+  border-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+/* ========================================================
+           3. STRUCTURAL PSEUDO-CLASSES (:)
+           ======================================================== */
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  padding: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 5px;
+}
+
+/* :first-child - Selects the first item in the list */
+ul li:first-child {
+  border-left: 5px solid #007bff;
+  font-weight: bold;
+}
+
+/* :last-child - Selects the last item in the list */
+ul li:last-child {
+  background-color: #f8f9fa;
+}
+
+/* :nth-child(even) - Styles every alternate (even) list item */
+ul li:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* ========================================================
+           4. PSEUDO-ELEMENTS (::)
+           ======================================================== */
+
+/* ::first-letter - Styles only the very first letter of the paragraph */
+.intro-text::first-letter {
+  font-size: 200%;
+  font-weight: bold;
+  color: #007bff;
+  float: left;
+  margin-right: 5px;
+  line-height: 1;
+}
+
+/* ::before - Injects decoration right before the heading text */
+.section-title::before {
+  content: "🔥 ";
+}
+
+/* ::after - Injects decoration right after the heading text */
+.section-title::after {
+  content: " (Updated)";
+  font-size: 0.6em;
+  color: #888;
+  vertical-align: middle;
+}
+
+/* ::selection - Changes text highlights when selected by user mouse */
+p::selection {
+  background-color: #ffeb3b;
+  color: #000;
+}
